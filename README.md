@@ -49,7 +49,7 @@ I learn by **building real-world projects**, focusing on automation, scalability
 
 ## 📂 Projects (Hands-on Learning)
 - 🔹 Cloud deployment projects using AWS  
-- 🔹 CI/CD pipeline implementations  
+- 🔹 AI-Cloud-Cost-Detective 
 - 🔹 Dockerized applications  
 - 🔹 Kubernetes deployment demos  
 - 🔹 Infrastructure automation using Ansible  
