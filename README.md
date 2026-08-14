@@ -50,7 +50,7 @@ I learn by **building real-world projects**, focusing on automation, scalability
 ## 📂 Projects (Hands-on Learning)
 - 🔹 Cloud deployment projects using AWS  
 - 🔹 AI-Cloud-Cost-Detective 
-- 🔹 Dockerized applications  
+- 🔹 aws-three-tier-terraform  
 - 🔹 Kubernetes deployment demos  
 - 🔹 Infrastructure automation using Ansible  
 
