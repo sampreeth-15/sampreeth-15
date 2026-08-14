@@ -51,7 +51,7 @@ I learn by **building real-world projects**, focusing on automation, scalability
 - 🔹 Cloud deployment projects using AWS  
 - 🔹 AI-Cloud-Cost-Detective 
 - 🔹 aws-three-tier-terraform  
-- 🔹   
+- 🔹 Cloud-terraform-project
 
 > 📌 *All projects are built as part of my learning journey and continuously improved.*
 
